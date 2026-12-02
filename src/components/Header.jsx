@@ -1,5 +1,6 @@
 
-function Header({ mostrarInicio, mostrarUsuario, mostrarUbicacion, mostrarAtencionUsuario }) {
+// Agrega mostrarRecoleccion entre las llaves de los parámetros:
+function Header({ mostrarInicio, mostrarRecoleccion, mostrarUsuario, mostrarUbicacion, mostrarAtencionUsuario }) {
   // mostrarInicio es nueva: es la función que App le entrega para cambiar a la vista "inicio"
   return (
     <header className="header">
@@ -13,7 +14,9 @@ function Header({ mostrarInicio, mostrarUsuario, mostrarUbicacion, mostrarAtenci
           Inicio
         </button>
 
-        <a href="#">Recoleccion</a>
+        <button onClick={mostrarRecoleccion}>
+         Recolección
+        </button>
 
         <button onClick={mostrarUsuario}>
           Usuario

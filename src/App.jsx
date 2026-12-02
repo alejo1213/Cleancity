@@ -11,6 +11,7 @@ import Usuario from "./components/Usuario";
 import Ubicacion from "./components/Ubicacion";
 import AtencionUsuario from "./components/AtencionUsuario";
 import Inicio from "./components/Inicio"; // el dashboard nuevo
+import Recoleccion from "./components/Recoleccion";
 import "./App.css";
 
 function App() {
@@ -39,12 +40,14 @@ function App() {
         mostrarUsuario={() => setVista("usuario")}
         mostrarUbicacion={() => setVista("ubicacion")}
         mostrarAtencionUsuario={() => setVista("atencion")}
+        mostrarRecoleccion={() => setVista("recoleccion")}
       />
 
       {vista === "inicio" && <Inicio />}
       {vista === "usuario" && <Usuario usuario={usuario} ubicacion={ubicacion} />}
       {vista === "ubicacion" && <Ubicacion ubicacion={ubicacion} usuario={usuario} />}
       {vista === "atencion" && <AtencionUsuario />}
+      {vista === "recoleccion" && <Recoleccion />}
     </div>
   );
 }
